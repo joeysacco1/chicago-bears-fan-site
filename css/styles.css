@@ -1,0 +1,670 @@
+/* THIS CSS TEMPLATE IS TAKEN FROM OUR I360 TEMPLAATE ALONG WITH THE BASIC HTML BOILERPLATE*/
+/* natural box model */
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+/* 
+    PAGE THEME COLORS & TEXTURES 
+*/
+:root {
+  --orange: #E64100;
+  --navy: #0B162A;
+  --football-leather: url("../images/football-leather.jpg");
+  --yardline: url("../images/yardline.jpg");
+  --skyline: url("../images/chicago-skyline.jpg");
+}
+/* 
+    UTILITIES 
+*/
+
+/* hides an element on screen, but not from screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+/* no break */
+.nobr {
+  white-space: nowrap;
+}
+
+
+/* 
+    NAVIGATION 
+*/
+.material-symbols-outlined {
+  font-variation-settings:
+      'FILL' 0,
+      'wght' 500,
+      'GRAD' 0,
+      'opsz' 48
+}
+
+.openbtn {
+  position: absolute;
+  left: 20px;
+  top: 10px;
+  color: var(--navy);
+  font-family: 'PT Sans', sans-serif;
+}
+
+.openbtn:hover {
+  color: white;
+  cursor: pointer;
+}
+
+.menu-button {
+  font-size: 36px !important;
+  position: relative;
+  top: 6px;
+  left: -4px;
+}
+
+.menu-text {
+  font-size: 12px;
+  display: block;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style-type: none;
+}
+
+/* The side navigation menu */
+.is-visible {
+  background-color: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  z-index: 9999;
+  display: block;
+}
+
+#mySidenav {
+  z-index: 10000;
+}
+
+.sidenav {
+  height: 100%;
+  /* 100% Full-height */
+  width: 0;
+  /* 0 width - change this with JavaScript */
+  position: fixed;
+  /* Stay in place */
+  z-index: 1;
+  /* Stay on top */
+  top: 0;
+  /* Stay at the top */
+  left: 0;
+  overflow-x: hidden;
+  /* Disable horizontal scroll */
+  padding-top: 60px;
+  /* Place content 60px from the top */
+  transition: 0.5s;
+  /* 0.5 second transition effect to slide in the sidenav */
+  background-color: var(--orange);
+}
+
+/* The navigation menu links */
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  display: block;
+  transition: 0.3s;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--navy);
+}
+
+/* When you mouse over the navigation links, change their color */
+.sidenav a:hover {
+  color: white;
+}
+
+/* Position and style the close button (top right corner) */
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+/* 
+    SPECIFIC TYPOGRAPHY FAMILIES
+*/
+.pt-sans-regular {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.pt-sans-bold {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.pt-sans-regular-italic {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.pt-sans-bold-italic {
+  font-family: "PT Sans", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.oswald-heading {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;      
+  font-style: normal;
+}
+
+.roboto-body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+/* 
+    HEADERS, PARAGRAPHS, AND OTHER TYPOGRAPHY 
+*/
+h2, h3, h4, h5, h6, p, li, a, td {
+  display: table;            
+  margin: 1rem;         
+  padding: 0.25em 0.5em;    
+}
+figcaption{
+  display: block;   
+  background-color: white;
+  color: var(--orange);
+  padding: 1rem;
+  margin: 1rem auto;       
+  width: auto;           
+  box-sizing: content-box;
+  text-align: center;
+}
+h1 {
+  font-weight: 100;
+  padding: 1rem;
+  color: var(--navy);
+  margin: 1rem auto;
+  text-align: center;
+}
+h1 span {
+  font-weight: 700;
+}
+h2 {
+  font-weight: normal;
+  background-color: var(--orange);
+  text-align: center;
+  margin: 1rem auto;
+}
+
+h3 {
+  letter-spacing: 2px;
+  background-color: var(--navy);
+  color: var(--orange);
+
+}
+
+p {
+  font-size: 20px;
+  background-color: var(--orange);
+  color: var(--navy);
+  
+}
+
+/*
+    HEADER, BODY, & FOOTER IMAGES
+*/
+header h1, .container {
+width: 800px;
+text-align: center;
+margin: 0 auto;
+height: 5rem;
+}
+header {
+  position: relative;
+  overflow: hidden; 
+}
+
+header .all-over-bkg {
+  position: absolute;
+  inset: 0;  
+  z-index: -1;
+  background-image: var(--football-leather);
+  background-repeat: no-repeat;
+  background-position: center bottom;  
+  background-size: cover; 
+}
+header::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  transform: scaleX(-1);
+  transform-origin: center;
+  z-index: -1; 
+}
+body {
+  background-image: var(--yardline);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;    
+  min-height: 100vh;
+         
+}
+main {
+  flex: 1;                  
+}
+footer {
+  padding: 2.0em;
+  text-align: center;
+  padding: 2em;
+  color: var(--navy);
+  background-image: var(--skyline);
+  background-size: cover;           
+  background-repeat: no-repeat;        
+  background-position: center center;    
+  background-color:rgba(255,255,255,0.5);
+  background-blend-mode: lighten;
+  background-position: 50% 63%;
+
+}
+/* 
+    INDEX PAGE 
+*/
+.content-wrapper {
+  display: flex;
+  gap: 1rem;            
+  padding: 2rem 1rem;
+}
+
+.main-content {
+  flex: 2;
+}
+
+/* Blog Preview */
+.blog-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: rgba(11, 22, 42, 0.3); 
+  padding: 1.5rem;                    
+  border: 2px solid var(--orange);
+  border-radius: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  align-self: flex-end;
+  align-items: center;
+  margin-left: auto;
+}
+
+.blog-preview h2 {
+  margin: 0 0 0.75rem;
+  color: var(--navy);
+  font-size: 1.5rem;
+}
+
+.blog-preview p {
+  margin: 0 0 1rem;
+  line-height: 1.4;
+  color: white;
+  background: none;
+}
+
+.blog-preview a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.blog-preview a:hover {
+  text-decoration: underline;
+}
+
+/* History Preview */
+.history-preview {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+  background: rgba(11, 22, 42, 0.3);
+  overflow: hidden;
+  border: 2px solid var(--orange);
+  border-radius: 8px;
+}
+
+.history-preview a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.history-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.history-caption {
+  padding: 1rem;
+  background: rgba(11, 22, 42, 0.6);
+}
+
+.history-caption h2 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+}
+
+.history-caption p {
+  margin: 0;
+  color: white;
+}
+
+/* News Preview */
+.news-preview {
+  display: block;              
+  background: rgba(11,22,42,0.3);
+  padding: 1.5rem;
+  margin: 1.5rem 0;            
+  border: 2px solid var(--orange);
+  border-radius: 8px;
+  color: white;
+  box-sizing: border-box;
+}
+
+.news-preview h2 {
+  margin: 0 0 0.75rem;
+  color: var(--navy);
+  font-size: 1.5rem;
+}
+
+.news-preview p {
+  margin: 0 0 1rem;
+  line-height: 1.4;
+}
+
+.news-preview a {
+  color: var(--orange);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.news-preview a:hover {
+  text-decoration: underline;
+}
+
+
+/* ABOUT PAGE*/
+.about-page .about-me-section {
+  display: flex;
+  flex-direction: column;  
+  align-items: center; 
+  gap: 1.5rem;            
+  padding: 1rem;
+}
+
+.about-page .about-me-text,
+.about-page .about-me-image {
+  width: 100%;
+}
+
+.about-page .about-me-image img {
+  width: 50%;           
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* BLOG PAGE*/
+.blog-page .blog-post {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.blog-page .blog-text,
+.blog-page .blog-image {
+  width: 100%;
+}
+
+.blog-page .blog-image img {
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.blog-page .blog-image figcaption {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+/* NEWS PAGE*/
+.news-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;      
+  margin: 2rem 0;    
+}
+
+.news-image {
+  width: 100%;      
+}
+
+.news-image img {
+  max-width: 80%;    
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.news-image figcaption {
+  text-align: center;
+  margin-top: 0.5rem;
+}
+
+
+/* HISTORY PAGE*/
+.historical-player img {
+  width: 100%;             
+  max-width: 1200px;        
+  height: auto;
+  display: block;
+  margin: 0 auto 2rem;      
+}
+.history-page .history-item {
+  display: flex;
+  flex-direction: column;    
+  align-items: center;        
+  gap: 1rem;                  
+  margin-bottom: 2rem;
+}
+
+.history-page .historical-player,
+.history-page .history-text {
+  width: 100%;                
+}
+
+.history-page .historical-player figcaption {
+  display: inline-block;
+  text-align: center;
+}
+/* MEDIA QUERIES FROM SMALLEST TO LARGEST = MOBILE FIRST */
+/* Extra small devices (portrait phones, less than 576px)
+No media query for `xs` since this is the default */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) { 
+  header {
+    padding: 2rem 1rem;
+  }
+  h1.oswald-heading {
+    font-size: 2.5rem;
+  }
+  .openbtn {
+    left: 30px;
+    top: 20px;
+  }
+  .content-wrapper {
+    padding: 1.5rem;
+    gap: 1.5rem;
+  }
+  footer.footer {
+    padding: 1.5rem 0;
+  }
+  footer.footer .container {
+    padding: 0 2rem;
+    text-align: center;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  header {
+    padding: 3rem 2rem;
+  }
+  h1.oswald-heading {
+    font-size: 3rem;
+  }
+  h2, h3 {
+    padding: 0.75em 1.5em;
+    font-size: 1.3rem;
+  }
+  footer.footer {
+    padding: 2rem 0;
+  }
+  footer.footer .container {
+    max-width: 960px !important;
+    padding: 0 2rem;
+    text-align: center;
+  }
+  .content-wrapper {
+    flex-direction: row;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  .main-content {
+    flex: 2;
+  }
+  
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+  .blog-divider {
+    flex: 1;
+  }
+  .new-preview {
+    width: 200%;           
+    max-width: none;       
+    padding: 1rem;         
+    box-sizing: border-box;
+    margin: 0 auto;       
+  }
+
+  .new-preview h2,
+  .new-preview p {
+    width: 200%;           
+    max-width: none;       
+    margin: 0 0 1rem;      
+  }
+  .history-page .history-item {
+    flex-direction: row;      
+    align-items: flex-start;  
+    gap: 2rem;                
+  }
+
+  .history-page .historical-player,
+  .history-page .history-text {
+    flex: 1;
+  }
+  .blog-page .blog-post {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+
+  .blog-page .blog-text {
+    flex: 2;            
+  }
+
+  .blog-page .blog-image {
+    flex: 1;             
+    text-align: left;
+    height: 100%;
+
+  }
+
+  .blog-page .blog-image img {
+    max-width: 100%;
+  }
+  
+  .about-page .about-me-section {
+    flex-direction: row;     
+    align-items: flex-start; 
+    gap: 2rem;               
+  }
+
+  .about-page .about-me-text {
+    flex: 2;                
+  }
+
+  .about-page .about-me-image {
+    flex: 1;               
+    text-align: left;        
+  }
+
+  .about-page .about-me-image img {
+    max-width: 100%;        
+  }
+  .news-page {
+    flex-direction: row;         
+    align-items: flex-end;     
+  }
+
+  .news-text {
+    flex: 2;                    
+  }
+
+  .news-image {
+    flex: 1;                     
+    max-width: none;            
+  }
+
+  .news-image img {
+    max-width: 100%;             
+    margin: 0;                  
+  }
+}
+
+/* Extra large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  
+}
